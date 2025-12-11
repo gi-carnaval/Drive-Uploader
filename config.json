@@ -1,0 +1,9 @@
+{
+  "watchFolder": "watch",
+  "logFolder": "uploader-logs",
+  "driveFolderId": "PASTE_DRIVE_FOLDER_ID_HERE",
+  "serviceAccountFile": "service-account.json",
+  "batchSize": 10,
+  "concurrency": 3,
+  "maxRetries": 5
+}

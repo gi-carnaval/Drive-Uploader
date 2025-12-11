@@ -1,0 +1,11 @@
+{
+  "WatchFolder": "D:\\gicar\\Desktop\\fotos",
+  "LogFolder": "C:\\www\\driver-uploader\\bin\\Release\\net8.0\\uploader-logs",
+  "QueueFile": null,
+  "UploadedFile": null,
+  "BatchSize": 10,
+  "Concurrency": 3,
+  "MaxRetries": 5,
+  "DriveFolderId": "root",
+  "ServiceAccountFile": "C:\\www\\driver-uploader\\bin\\Release\\net8.0\\service-account.json"
+}

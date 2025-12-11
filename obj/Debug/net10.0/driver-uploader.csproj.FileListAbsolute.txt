@@ -1,0 +1,14 @@
+c:\www\driver-uploader\bin\Debug\net10.0\driver-uploader.exe
+C:\www\driver-uploader\bin\Debug\net10.0\driver-uploader.deps.json
+C:\www\driver-uploader\bin\Debug\net10.0\driver-uploader.runtimeconfig.json
+c:\www\driver-uploader\bin\Debug\net10.0\driver-uploader.dll
+c:\www\driver-uploader\bin\Debug\net10.0\driver-uploader.pdb
+c:\www\driver-uploader\obj\Debug\net10.0\driver-uploader.GeneratedMSBuildEditorConfig.editorconfig
+c:\www\driver-uploader\obj\Debug\net10.0\driver-uploader.AssemblyInfoInputs.cache
+c:\www\driver-uploader\obj\Debug\net10.0\driver-uploader.AssemblyInfo.cs
+c:\www\driver-uploader\obj\Debug\net10.0\driver-uploader.csproj.CoreCompileInputs.cache
+c:\www\driver-uploader\obj\Debug\net10.0\driver-uploader.dll
+c:\www\driver-uploader\obj\Debug\net10.0\refint\driver-uploader.dll
+c:\www\driver-uploader\obj\Debug\net10.0\driver-uploader.pdb
+C:\www\driver-uploader\obj\Debug\net10.0\driver-uploader.genruntimeconfig.cache
+C:\www\driver-uploader\obj\Debug\net10.0\ref\driver-uploader.dll
